@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bake & Cake | Artisan Bakery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Bake & Cake</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="cart-icon" id="cart-btn">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button id="close-cart" class="icon-btn"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Items injected by JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="total">Total: $<span id="cart-total">0.00</span></div>
+            <button class="btn primary-btn checkout-btn">Checkout</button>
+        </div>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <section id="home" class="hero fade-in">
+        <div class="hero-content">
+            <h1>Artisan Pastries Baked with Love</h1>
+            <p>Experience the finest handcrafted cakes, breads, and desserts made fresh daily with premium ingredients.</p>
+            <div class="hero-btns">
+                <a href="#menu" class="btn primary-btn">Order Now</a>
+                <a href="#about" class="btn secondary-btn">Our Story</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about section-padding slide-up">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Our Sweet Story</h2>
+                    <p>Bake & Cake started with a simple passion: bringing joy to people through delicious, perfectly crafted baked goods. We source local, high-quality ingredients to ensure every bite is memorable.</p>
+                    <ul class="features">
+                        <li><i class="fas fa-check-circle"></i> 100% Organic Ingredients</li>
+                        <li><i class="fas fa-check-circle"></i> Freshly Baked Daily</li>
+                        <li><i class="fas fa-check-circle"></i> Custom Cake Designs</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="placeholder-img" style="background-image: url('https://images.unsplash.com/photo-1555507015-c649174542ee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu section-padding slide-up">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Menu</h2>
+                <p>Order online for pickup or delivery</p>
+            </div>
+            
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="cakes">Cakes</button>
+                <button class="filter-btn" data-filter="pastries">Pastries</button>
+                <button class="filter-btn" data-filter="breads">Breads</button>
+            </div>
+
+            <div class="menu-grid" id="menu-grid">
+                <!-- Menu items injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials section-padding slide-up">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card glass">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"The best red velvet cake I've ever had! The online ordering was so easy and the pickup was completely seamless."</p>
+                    <h4>- Sarah Jenkins</h4>
+                </div>
+                <div class="testimonial-card glass">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"Their sourdough bread is incredible. Crispy crust and soft inside. I order it every weekend."</p>
+                    <h4>- Michael T.</h4>
+                </div>
+                <div class="testimonial-card glass">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Ordered custom cupcakes for my daughter's birthday. They looked amazing and tasted even better!"</p>
+                    <h4>- Emily R.</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Bake & Cake</h3>
+                    <p>Creating sweet memories since 2026. Your neighborhood artisan bakery.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Bakery Lane, Sweet City</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> hello@bakeandcake.com</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Hours</h3>
+                    <p>Mon - Fri: 7am - 6pm</p>
+                    <p>Sat - Sun: 8am - 4pm</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bake & Cake. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
